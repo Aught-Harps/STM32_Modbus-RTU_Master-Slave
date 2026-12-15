@@ -1,0 +1,22 @@
+{
+  "name": "Modbus RTU Sensor Slave",
+  "pins": ["VCC", "GND", "TX", "RX", "DE_RE", "COIL_LED"],
+  "controls": [
+    {
+      "id": "temp",
+      "label": "Simulated Temp (0.1 °C)",
+      "type": "range",
+      "min": 200,
+      "max": 850,
+      "step": 5
+    },
+    {
+      "id": "pressure",
+      "label": "Simulated Pressure (kPa)",
+      "type": "range",
+      "min": 90,
+      "max": 250,
+      "step": 1
+    }
+  ]
+}
