@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "author": "Embedded Modbus Portfolio",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-st-nucleo-c031c6", "id": "nucleo", "top": 0, "left": 0 },
+    { "type": "chip-modbus-slave", "id": "slave1", "top": 60, "left": 280 },
+    { "type": "wokwi-led", "id": "led_coil", "top": -30, "left": 420, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "led_tx", "top": -30, "left": 180, "attrs": { "color": "green" } }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "nucleo:PB6", "slave1:RX", "blue", [] ],
+    [ "nucleo:PB7", "slave1:TX", "orange", [] ],
+    [ "nucleo:PA8", "slave1:DE_RE", "purple", [] ],
+    [ "nucleo:PA8", "led_tx:A", "purple", [] ],
+    [ "nucleo:GND.1", "led_tx:C", "black", [] ],
+    [ "slave1:VCC", "nucleo:3V3", "red", [] ],
+    [ "slave1:GND", "nucleo:GND.2", "black", [] ],
+    [ "slave1:COIL_LED", "led_coil:A", "red", [] ],
+    [ "nucleo:GND.2", "led_coil:C", "black", [] ]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "baudRate": 115200
+  }
+}
