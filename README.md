@@ -7,7 +7,7 @@ This project demonstrates deterministic protocol handling without external Modbu
 ---
 
 ## Live Simulation
-* **Wokwi Project Link:** `[https://wokwi.com/projects/483481576223505409]`
+* **Wokwi Project Link:** `https://wokwi.com/projects/483481576223505409`
 * **Interactive Controls:** Click the green **Modbus RTU Sensor Slave** chip during simulation to adjust live Temperature (`20.0 °C – 85.0 °C`) and Pressure (`90 – 250 kPa`) registers.
 
 ---
